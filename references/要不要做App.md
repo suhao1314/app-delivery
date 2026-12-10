@@ -21,6 +21,7 @@
 - 先评估[微信小程序多端框架](https://developers.weixin.qq.com/miniprogram/dev/platform-capabilities/miniapp/)：用小程序语法一套代码出 Android、iOS、鸿蒙，已有小程序可升级为多端项目（详见[技术选型](技术选型.md)）。
 - 账号打通看[后端与账号](后端与账号.md)「小程序和 App 账号打通」。
 - 小程序端的流程、审核、发布仍归小程序 Skill，不在本 Skill 里改。
+- 两端并存时，互相跳转和返回按[深链与小程序互跳](深链与小程序互跳.md)；本 Skill 与小程序 Skill 的流程差别看 [SKILL.md 的对照表](../SKILL.md)。
 
 ## 怎样算通过
 

@@ -28,6 +28,10 @@
 - iOS：常见第三方 SDK 要带隐私清单和签名（2024-05-01 起）；App 自己用到「需说明原因的 API」要在 `PrivacyInfo.xcprivacy` 写原因【[隐私清单](https://developer.apple.com/documentation/bundleresources/privacy-manifest-files)、[第三方 SDK 要求](https://developer.apple.com/support/third-party-SDK-requirements/)】。
 - Google Play：数据安全表单如实填写（见[上架-GooglePlay](上架-GooglePlay.md)）。
 
+## 苹果对隐私的条文（审核指南 5.1.1，2026-12-10 打开）
+
+隐私政策链接要同时在 App Store Connect 和 App 内易找处；收集数据要取得同意，付费功能不得依赖用户授予数据权限；只要核心功能需要的数据，能用系统选择器就别申请全相册或通讯录；不得诱导或强迫用户同意不必要的数据访问；要给撤回同意的入口。逐项提审检查见[提审门禁与驳回处理](提审门禁与驳回处理.md)。
+
 ## 自检
 
 - 清除数据后首次启动，用抓包工具或日志确认：点同意之前没有任何第三方域名请求。

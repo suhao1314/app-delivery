@@ -13,9 +13,9 @@
 | 内购 3.1.1 | 课程、会员、虚拟服务等数字内容走 App 内购买 | [审核指南](https://developer.apple.com/app-store/review/guidelines/) |
 | 佣金率（中国内地，2026-03-15 起） | **标准 25%**（原 30%）；**App Store Small Business Program、Mini Apps Partner Program 符合条件的 IAP、以及满一年后的自动续费订阅：12%**（原 15%） | [苹果新闻 2026-03-13](https://developer.apple.com/cn/news/?id=dadukodv) |
 | 佣金率（其他市场参考） | 小企业计划页仍写付费 App / IAP **15%**（上一日历年总收入 ≤100 万美元及新开发者可申请）；未参加小企业计划时其他市场常见标准抽成为 30%，订阅满一年后常见 15%——**以所在店面当次协议与财务报告为准** | [Small Business Program](https://developer.apple.com/app-store/small-business-program/)、[中文页](https://developer.apple.com/cn/app-store/small-business-program/) |
-| 不下载代码 2.5.2 | 不能下载可执行代码改变 App 功能；JS 热更新有审核风险，默认不用 | 审核指南 |
-| 测试 | TestFlight 内测、外测 | 官方 |
-| 审核时长 | 官方未承诺固定时长；有开发者在 X 上抱怨等了一个多月（个例，来源主张） | — |
+| 不下载代码 2.5.2 | 不能下载、安装或执行引入或改变 App 功能的代码；JS 热更新只能用于不改变功能的内容，默认不用 | [审核指南](https://developer.apple.com/app-store/review/guidelines/)；边界见[签名证书与构建](签名证书与构建.md) |
+| 测试 | TestFlight：内部测试者最多 100 人，外部最多 10,000 人，外部可能需审核，单个构建最长可测 90 天 | [TestFlight overview](https://developer.apple.com/help/app-store-connect/test-a-beta-version/testflight-overview/) |
+| 审核时长 | 官方目标：至少 50% 的提交 24 小时内、90% 的提交 48 小时内审完——是目标不是承诺；紧急才可请求加急。有开发者在 X 上抱怨等了一个多月（个例，来源主张） | [Request an expedited review](https://developer.apple.com/help/app-review/after-submitting-for-review/request-expedited-review/) |
 
 审核指南 2026-10-16 版有更新：AI 内容生成类 App 纳入 1.2「用户生成内容」管理（要有举报、屏蔽、内容过滤）。
 
@@ -46,11 +46,15 @@
 
 ## 提审清单
 
+逐项门禁（审核员可达、隐私一致、内购与外链、完整性、UGC、第三方、主体）和驳回处理流程见[提审门禁与驳回处理](提审门禁与驳回处理.md)；证书与签名见[签名证书与构建](签名证书与构建.md)。
+
 - [ ] Xcode 26 / iOS 26 SDK 构建
 - [ ] 备案号、名称一致（中国大陆）
 - [ ] 图标（可用 Icon Composer 做分层图标）、截图、描述、关键词、隐私政策网址、支持网址
 - [ ] 隐私标签、隐私清单
 - [ ] 审核测试账号和操作说明
 - [ ] 注销入口、Sign in with Apple（如需要）
-- [ ] 内购商品配置（如需要）
+- [ ] 内购商品配置完整、审核员可见、有恢复购买入口（如需要）
+- [ ] Notes for Review 写清所有新功能（2.3.1(a)）
+- [ ] 演示账号可登录、后端已开启（2.1(a)）
 - [ ] 驳回时把原文逐条记下，逐条回复和修改

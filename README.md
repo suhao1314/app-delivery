@@ -4,6 +4,12 @@
 
 从 [SKILL.md](SKILL.md) 开始。和其他 Skill 的调用关系见 [Skill 调度总图](https://github.com/suhao1314/ai-skill-index/blob/main/skill调度总图.md)。
 
+## 什么时候调用
+
+要做或改手机 App（iOS、安卓、鸿蒙）、电脑小工具，被商店驳回，要处理签名、热更新、推送、强更、灰度回滚，或已有小程序要出 App：用本仓。只做微信小程序走[小程序 Skill](https://github.com/suhao1314/wechat-miniprogram-skills)，网站、H5、后台走[网站 Skill](https://github.com/suhao1314/web-product-delivery)；三者怎么配合见 [SKILL.md](SKILL.md)。
+
+流程沿用小程序 Skill（四阶段、七道硬门、证据等级、提审门禁、版本变更单），与小程序的差别见 SKILL.md 的对照表。
+
 相关入口：
 - [界面质感与动效](https://github.com/suhao1314/interface-craft)（界面长什么样、怎么动，本仓只引用）
 - [微信小程序](https://github.com/suhao1314/wechat-miniprogram-skills)
