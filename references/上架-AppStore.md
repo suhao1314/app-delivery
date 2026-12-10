@@ -4,18 +4,31 @@
 
 | 项 | 内容 | 来源 |
 |---|---|---|
-| 开发者账号 | 中国大陆通过 Apple Developer App 注册，官方列示 **688 元/年**（99 美元），自动续订；个人或组织都可。组织需要 D-U-N-S 编码（待核当次流程）；个人账号的开发者名称显示法定姓名 | [成为会员](https://developer.apple.com/cn/programs/enroll/)；688 元为官方帮助页口径的二手整理，以购买页为准 |
+| 开发者账号 | 中国大陆通过 Apple Developer App 注册，官方列示 **688 元/年**（99 美元），自动续订；个人或组织都可。个人账号的开发者名称显示法定姓名。**组织账号必须提供法人实体的 D-U-N-S 编号**（见下节） | [成为会员](https://developer.apple.com/cn/programs/enroll/)；688 元以购买页为准 |
 | SDK 要求 | 2026-04-28 起必须用 Xcode 26 + iOS 26 SDK 构建 | [官方](https://developer.apple.com/support/upcoming-requirements/requirement-20260428a) |
 | 中国大陆上架 | 必须有 **App 备案号**，App Store Connect 填的名称和备案一致；游戏要版号；AI 生成合成功能要大模型/算法备案 | [中国大陆合规信息](https://developer.apple.com/cn/help/app-store-connect/manage-compliance-information/view-china-mainland-compliance-information/)、IT之家 2023-09 报道 |
 | 登录 4.8 | 第三方登录建主账号时，要同时提供 Sign in with Apple 这类隐私友好的登录方式；只用自家账号不需要 | [审核指南](https://developer.apple.com/app-store/review/guidelines/) |
 | 注销 5.1.1(v) | 能创建账号就必须能在 App 内发起注销 | [官方](https://developer.apple.com/help/app-review/guideline-reference/5-1-1-account-deletion/) |
 | 隐私 | 隐私清单、第三方 SDK 签名、App Store 隐私标签如实填写 | 见[隐私合规与SDK](隐私合规与SDK.md) |
-| 内购 3.1.1 | 课程、会员、虚拟服务等数字内容走 App 内购买；分成比例按当次官方页核（待核，不写数字） | [审核指南](https://developer.apple.com/app-store/review/guidelines/)、[小企业计划](https://developer.apple.com/app-store/small-business-program/) |
+| 内购 3.1.1 | 课程、会员、虚拟服务等数字内容走 App 内购买 | [审核指南](https://developer.apple.com/app-store/review/guidelines/) |
+| 佣金率（中国内地，2026-03-15 起） | **标准 25%**（原 30%）；**App Store Small Business Program、Mini Apps Partner Program 符合条件的 IAP、以及满一年后的自动续费订阅：12%**（原 15%） | [苹果新闻 2026-03-13](https://developer.apple.com/cn/news/?id=dadukodv) |
+| 佣金率（其他市场参考） | 小企业计划页仍写付费 App / IAP **15%**（上一日历年总收入 ≤100 万美元及新开发者可申请）；未参加小企业计划时其他市场常见标准抽成为 30%，订阅满一年后常见 15%——**以所在店面当次协议与财务报告为准** | [Small Business Program](https://developer.apple.com/app-store/small-business-program/)、[中文页](https://developer.apple.com/cn/app-store/small-business-program/) |
 | 不下载代码 2.5.2 | 不能下载可执行代码改变 App 功能；JS 热更新有审核风险，默认不用 | 审核指南 |
 | 测试 | TestFlight 内测、外测 | 官方 |
 | 审核时长 | 官方未承诺固定时长；有开发者在 X 上抱怨等了一个多月（个例，来源主张） | — |
 
 审核指南 2026-10-16 版有更新：AI 内容生成类 App 纳入 1.2「用户生成内容」管理（要有举报、屏蔽、内容过滤）。
+
+## 组织账号与 D-U-N-S
+
+来源：[D-U-N-S 编号](https://developer.apple.com/cn/help/account/membership/D-U-N-S/)（2026-12-10 打开）。
+
+1. D-U-N-S 是邓白氏（Dun & Bradstreet）维护的九位企业识别码。加入 Apple Developer Program / Enterprise Program 时，Apple 用它核验组织身份。
+2. **公司和教育机构必须提供为其法人实体注册的 D-U-N-S**；政府组织可选；**个人身份注册不需要**。不接受 DBA、虚构公司、商号、分公司以组织身份注册。
+3. 注册前先在 Apple 流程里查找组织是否已有编号；没有则向 D&B 提交信息免费申请。可能被要求提供业务类型、员工人数、企业注册文件。
+4. 申请后最多约 **5 个工作日**收到编号；加急不会缩短。收到后 D&B 还需最多约 **2 个工作日**把信息同步给 Apple，同步后才能以组织身份注册。
+5. 若提示「贵组织不是法人实体」：可能是独资企业等状态，或法律状态未验证——独资企业/一人公司应按**个人**注册；若认为应是法人实体，准备完整企业注册文件联系 D&B 更正。
+6. 中国大陆组织注册还可走 Apple Developer App 流程【[使用 App 注册](https://developer.apple.com/cn/help/account/membership/enrolling-in-the-app/)】。
 
 ## 常见被拒（对着改）
 
